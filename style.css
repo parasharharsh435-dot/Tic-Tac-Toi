@@ -1,0 +1,46 @@
+:root {
+    color-scheme: light;
+}
+
+body {
+    font-family: "Times New Roman", Times, serif;
+    background-color: white;
+    color: black;
+    text-align: center;
+}
+
+button {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 18px;
+    margin: 5px;
+}
+
+.selected {
+    background-color: lightgray;
+}
+
+#game {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+#box {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+}
+
+#box div {
+    border: 2px solid black;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    cursor: pointer;
+}
+
+#result {
+    height: 30px;
+}
